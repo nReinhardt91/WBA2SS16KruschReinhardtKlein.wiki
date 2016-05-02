@@ -1,11 +1,14 @@
 Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
+Gliederung:
+1. Problemszenario
+2. Spezifikation REST Webservice
+3. ...
+
 ## Problemszenario:
 Dieter wohnt in einer WG und studiert Medieninformatik. In der WG gibt es immer Streitigkeiten  was es zu Essen geben soll und was genau für das Essen benötigt wird. Dieter hätte gerne eine Anwendung, die ihm dafür die Möglichkeit bietet Rezepte zu suchen, eine Einkaufsliste zu erstellen und diese Informationen ggf. mit der WG zu teilen. 
 
 ### zur Idee:
-
-Rezepte für Studenten
 
 Dienstanbieter: 
 
