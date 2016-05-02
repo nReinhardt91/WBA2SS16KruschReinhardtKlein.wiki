@@ -42,9 +42,8 @@ Anwendungslogik
 | --- | --- | --- | --- | --- |
 | Einkaufsliste | GET | Gibt die Lebensmittel aus | --- | --- |
 | Einkaufsliste | PUT | Bearbeitet die Lebensmittel | --- | --- |
-| Rezept | GET | --- | --- | --- |
+| Rezept | GET | liefert Zutaten und Beschreibung | --- | --- |
 | Rezept | PUT | Rezept aktualisieren, bearbeiten | --- | --- |
-| Rezept | POST | neues Rezept anlegen | --- | --- |
-| Rezept | DELETE | Rezept löschen | --- | --- |
-| Liste Rezepte | GET | --- | --- | --- |
-| Kommentar?? | --- | --- | --- | --- |
+| Liste Rezepte | GET | listet alle Rezepte auf | --- | --- |
+| Liste Rezept | POST | neues Rezept anlegen | --- | --- |
+| Liste Rezept | DELETE | ein Rezept löschen | --- | --- |
