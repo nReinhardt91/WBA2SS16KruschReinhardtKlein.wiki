@@ -40,10 +40,10 @@ Anwendungslogik
 ## Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
 | --- | --- | --- | --- | --- |
-| Einkaufsliste | GET | Gibt die Lebensmittel aus | --- | --- |
-| Einkaufsliste | PUT | Bearbeitet die Lebensmittel | --- | --- |
-| Rezept | GET | liefert Zutaten und Beschreibung | --- | --- |
-| Rezept | PUT | Rezept aktualisieren, bearbeiten | --- | --- |
-| Liste Rezepte | GET | listet alle Rezepte auf | --- | --- |
-| Liste Rezept | POST | neues Rezept anlegen | --- | --- |
-| Liste Rezept | DELETE | ein Rezept löschen | --- | --- |
+| Einkaufsliste | GET | Gibt die Lebensmittel aus | text/plain | application/json |
+| Einkaufsliste | PUT | Bearbeitet die Lebensmittel | text/plain | application/json |
+| Rezept | GET | liefert Zutaten und Beschreibung | text/plain | application/json |
+| Rezept | PUT | Rezept aktualisieren, bearbeiten | text/plain | application/json |
+| Liste Rezepte | GET | listet alle Rezepte auf | text/plain | application/json |
+| Liste Rezept | POST | neues Rezept anlegen | text/plain | application/json |
+| Liste Rezept | DELETE | ein Rezept löschen | text/plain | application/json |
