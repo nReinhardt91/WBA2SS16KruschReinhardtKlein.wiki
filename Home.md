@@ -40,16 +40,18 @@ Anwendungslogik
 ## Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
 | --- | --- | --- | --- | --- |
-| /Einkaufsliste | GET | liefert Einkaufsliste aus | text/plain | application/json |
-| /Einkaufsliste | PUT | bearbeitet die Einkaufsliste | text/plain | application/json |
-| /Rezepte/Rezept | GET | liefert das gesamte Rezept | text/plain | application/json |
-| /Rezepte/Rezept | PUT | Rezept aktualisieren, bearbeiten | text/plain | application/json |
-| /Rezepte/Rezept | DELETE | Rezept löschen | text/plain | application/json |
-| /Rezepte/Rezept/Zutaten | GET | liefert Zutaten | text/plain | application/json |
-| /Rezepte/Rezept/Beschreibung | GET | liefert Beschreibung | text/plain | application/json |
-| /Rezepte | GET | listet alle Rezepte auf | text/plain | application/json |
-| /Rezepte | POST | neues Rezept anlegen | text/plain | application/json |
-| /Rezepte | DELETE | ein Rezept löschen | text/plain | application/json |
-| /User | GET | listet alle User auf | text/plain | application/json |
-| /User | GET | listet alle User auf | text/plain | application/json |
-| /User | GET | listet alle User auf | text/plain | application/json |
+| /Einkaufsliste | GET | liefert Einkaufsliste aus | application/json | application/json |
+| /Einkaufsliste | PUT | bearbeitet die Einkaufsliste | application/json | application/json |
+| /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
+| /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
+| /Rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |
+| /Rezepte/{:id}/Zutaten | GET | liefert Zutaten | application/json | application/json |
+| /Rezepte/{:id}/Beschreibung | GET | liefert Beschreibung | application/json | application/json |
+| /Rezepte | GET | listet alle Rezepte auf | application/json | application/json |
+| /Rezepte | POST | neues Rezept anlegen | application/json | application/json |
+| /Wg/{:id}/User | GET | listet alle User der WG auf | application/json | application/json |
+| /Wg/{:id}/User | POST | fügt der Wg einen Mitbewohner hinzu | application/json | application/json |
+| /Wg/{:id}/User/{:id} | PUT | ändert einen Mitbewohner | application/json | application/json |
+| /Wg/{:id}/User/{:id} | DELETE | löscht einen Mitbewohner | application/json | application/json |
+| /Wg/{:id}/Einkaufliste | GET | gibt die Einkaufsliste der WG wieder | application/json | application/json |
+
