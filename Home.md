@@ -40,8 +40,6 @@ Anwendungslogik
 ## Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
 | --- | --- | --- | --- | --- |
-| /Einkaufsliste | GET | liefert Einkaufsliste aus | application/json | application/json |
-| /Einkaufsliste | PUT | bearbeitet die Einkaufsliste | application/json | application/json |
 | /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
 | /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
 | /Rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |
@@ -53,5 +51,6 @@ Anwendungslogik
 | /Wg/{:id}/User | POST | fügt der Wg einen Mitbewohner hinzu | application/json | application/json |
 | /Wg/{:id}/User/{:id} | PUT | ändert einen Mitbewohner | application/json | application/json |
 | /Wg/{:id}/User/{:id} | DELETE | löscht einen Mitbewohner | application/json | application/json |
-| /Wg/{:id}/Einkaufliste | GET | gibt die Einkaufsliste der WG wieder | application/json | application/json |
+| /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufsliste der WG wieder | application/json | application/json |
+| /Wg/:{id}/Einkaufsliste | PUT | bearbeitet die Einkaufsliste | application/json | application/json |
 
