@@ -40,10 +40,16 @@ Anwendungslogik
 ## Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
 | --- | --- | --- | --- | --- |
-| Einkaufsliste | GET | Gibt die Lebensmittel aus | text/plain | application/json |
-| Einkaufsliste | PUT | Bearbeitet die Lebensmittel | text/plain | application/json |
-| Rezept | GET | liefert Zutaten und Beschreibung | text/plain | application/json |
-| Rezept | PUT | Rezept aktualisieren, bearbeiten | text/plain | application/json |
-| Liste Rezepte | GET | listet alle Rezepte auf | text/plain | application/json |
-| Liste Rezept | POST | neues Rezept anlegen | text/plain | application/json |
-| Liste Rezept | DELETE | ein Rezept löschen | text/plain | application/json |
+| /Einkaufsliste | GET | liefert Einkaufsliste aus | text/plain | application/json |
+| /Einkaufsliste | PUT | bearbeitet die Einkaufsliste | text/plain | application/json |
+| /Rezepte/Rezept | GET | liefert das gesamte Rezept | text/plain | application/json |
+| /Rezepte/Rezept | PUT | Rezept aktualisieren, bearbeiten | text/plain | application/json |
+| /Rezepte/Rezept | DELETE | Rezept löschen | text/plain | application/json |
+| /Rezepte/Rezept/Zutaten | GET | liefert Zutaten | text/plain | application/json |
+| /Rezepte/Rezept/Beschreibung | GET | liefert Beschreibung | text/plain | application/json |
+| /Rezepte | GET | listet alle Rezepte auf | text/plain | application/json |
+| /Rezepte | POST | neues Rezept anlegen | text/plain | application/json |
+| /Rezepte | DELETE | ein Rezept löschen | text/plain | application/json |
+| /User | GET | listet alle User auf | text/plain | application/json |
+| /User | GET | listet alle User auf | text/plain | application/json |
+| /User | GET | listet alle User auf | text/plain | application/json |
