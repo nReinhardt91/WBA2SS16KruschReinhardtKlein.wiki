@@ -47,6 +47,9 @@ Anwendungslogik
 | /Rezepte/{:id}/Beschreibung | GET | liefert Beschreibung | application/json | application/json | |
 | /Rezepte | GET | listet alle Rezepte auf | application/json | application/json | |
 | /Rezepte | POST | neues Rezept anlegen | application/json | application/json | |
+
+| Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
+| --- | --- | --- | --- | --- | --- |
 | /Wg/{:id}/User | GET | listet alle User der WG auf | application/json | application/json | |
 | /Wg/{:id}/User | POST | fügt der Wg einen Mitbewohner hinzu | application/json | application/json | |
 | /Wg/{:id}/User/{:id} | PUT | ändert einen Mitbewohner | application/json | application/json | |
