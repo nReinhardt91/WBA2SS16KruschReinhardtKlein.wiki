@@ -48,6 +48,10 @@ Anwendungslogik
 | /Rezepte | GET | listet alle Rezepte auf | application/json | application/json |1 |
 | /Rezepte | POST | neues Rezept anlegen | application/json | application/json |1 |
 
+Zutaten als Array, Zutat 300 Gramm, atomare Einheiten nicht "300 Gramm" 
+
+
+/* ------- */
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
 | /Wg/{:id} | GET | gibt eine WG zurück | application/json | application/json | |
