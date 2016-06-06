@@ -55,7 +55,7 @@ Bilder im Rezept einfügen
 
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
-| /Wg/{:id} | GET | gibt eine WG zurück | application/json | application/json | |
+| /Wg/{:id} | GET | gibt eine WG (id, name, strasse)zurück | application/json | application/json | |
 | /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json | |
 | /Wg/{:id} | DELETE | löscht eine WG | application/json | application/json | |
 | /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json | |
