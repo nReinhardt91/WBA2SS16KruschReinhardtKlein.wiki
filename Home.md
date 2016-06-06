@@ -41,11 +41,11 @@ Anwendungslogik
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
 | /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |1 |
-| /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json | |
+| /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |1 |
 | /Rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |1 |
 | /Rezepte/{:id}/Zutaten | GET | liefert Zutaten | application/json | application/json | |
 | /Rezepte/{:id}/Beschreibung | GET | liefert Beschreibung | application/json | application/json | |
-| /Rezepte | GET | listet alle Rezepte auf | application/json | application/json | |
+| /Rezepte | GET | listet alle Rezepte auf | application/json | application/json |1 |
 | /Rezepte | POST | neues Rezept anlegen | application/json | application/json |1 |
 
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
