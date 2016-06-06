@@ -49,16 +49,18 @@ Anwendungslogik
 | /Rezepte | POST | neues Rezept anlegen | application/json | application/json |1 |
 
 Zutaten als Array, Zutat 300 Gramm, atomare Einheiten nicht "300 Gramm" 
-
+Bilder im Rezept einfügen
 
 /* ------- */
+
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
 | /Wg/{:id} | GET | gibt eine WG zurück | application/json | application/json | |
-| /Wg/{:id}/User | GET | listet alle User der WG auf | application/json | application/json | |
-| /Wg/{:id}/User | POST | fügt der Wg einen Mitbewohner hinzu | application/json | application/json | |
-| /Wg/{:id}/User/{:id} | PUT | ändert einen Mitbewohner | application/json | application/json | |
-| /Wg/{:id}/User/{:id} | DELETE | löscht einen Mitbewohner | application/json | application/json | |
-| /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufsliste der WG wieder | application/json | application/json | |
-| /Wg/:{id}/Einkaufsliste | PUT | bearbeitet die Einkaufsliste | application/json | application/json | |
+| /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json | |
+| /Wg/{:id} | DELETE | löscht eine WG | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste/{:id} | PUT | bearbeitet eine Einkaufsliste | application/json | application/json | |
 
