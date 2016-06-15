@@ -6,7 +6,9 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 2. Spezifikation REST Webservice
 
-### Problemszenario:
+3. Use Cases
+
+### 1. Problemszenario:
 
 Dieter wohnt in einer WG und studiert Medieninformatik. In der WG gibt es immer Streitigkeiten was es zu Essen geben soll und was genau für das Essen benötigt wird. Dieter hätte gerne eine Anwendung, die ihm dafür die Möglichkeit bietet Rezepte zu suchen, eine Einkaufsliste zu erstellen und diese Informationen ggf. mit der WG zu teilen.
 
@@ -37,7 +39,7 @@ Anwendungslogik
 * Rezepte kommentieren, bewerten (Schwierigkeit und Geschmack)
 * Einkaufsliste bearbeiten, hinzufügen, löschen
 
-## Spezifikation REST Webservice
+### 2. Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
 | /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |1 |
@@ -66,5 +68,5 @@ Bilder im Rezept einfügen
 
 Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abendessen...
 
-## Use Cases:
+### 3. Use Cases:
 1. Szenario: Ein Nutzer hat am nächsten Tag Geburtstag und möchte für seine Grillparty einkaufen gehen. Er geht zum nächsten Rewe und besorgt alle Lebensmittel. Nachdem Bezahlen löscht er diese Einkaufsliste.
