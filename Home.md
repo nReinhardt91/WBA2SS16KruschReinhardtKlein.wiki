@@ -65,3 +65,6 @@ Bilder im Rezept einfügen
 | /Wg/{:id}/Einkaufsliste/{:id} | PUT | bearbeitet eine Einkaufsliste | application/json | application/json | |
 
 Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abendessen...
+
+Use Cases:
+1. Szenario: Ein Nutzer hat am nächsten Tag Geburtstag und möchte für seine Grillparty einkaufen gehen. Er geht zum nächsten Rewe und besorgt alle Lebensmittel. Nachdem Bezahlen löscht er diese Einkaufsliste.
