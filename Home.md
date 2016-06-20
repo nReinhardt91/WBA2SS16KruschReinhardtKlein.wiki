@@ -40,7 +40,7 @@ Anwendungslogik
 * Einkaufsliste bearbeiten, hinzufügen, löschen
 
 ### 2. Spezifikation REST Webservice
-|--- | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
+| | Ressource | Methode | Semantik | content-type (req) | content-type (res) |
 | --- | --- | --- | --- | --- | --- |
 | x | /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
 | x |  /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
@@ -55,7 +55,7 @@ Bilder im Rezept einfügen
 
 /* ------- */
 
-| Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
+| | Ressource | Methode | Semantik | content-type (req) | content-type (res)  Status |
 | --- | --- | --- | --- | --- | --- |
 | x | /Wg/{:id} | GET | gibt eine WG (id, name, strasse)zurück | application/json | application/json |
 | x | /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json |
