@@ -42,13 +42,13 @@ Anwendungslogik
 ### 2. Spezifikation REST Webservice
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
-| /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |1 |
-| /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |1 |
-| /Rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |1 |
-| /Rezepte/{:id}/Zutaten | GET | liefert Zutaten | application/json | application/json | |
-| /Rezepte/{:id}/Beschreibung | GET | liefert Beschreibung | application/json | application/json | |
-| /Rezepte | GET | listet alle Rezepte auf | application/json | application/json |1 |
-| /Rezepte | POST | neues Rezept anlegen | application/json | application/json |1 |
+| x | /Rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
+| x |  /Rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
+| x |  /Rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |
+| o | /Rezepte/{:id}/Zutaten | GET | liefert Zutaten | application/json | application/json |
+| o | /Rezepte/{:id}/Beschreibung | GET | liefert Beschreibung | application/json | application/json |
+| x | /Rezepte | GET | listet alle Rezepte auf | application/json | application/json |
+| x | /Rezepte | POST | neues Rezept anlegen | application/json | application/json |
 
 Zutaten als Array, Zutat 300 Gramm, atomare Einheiten nicht "300 Gramm" 
 Bilder im Rezept einfügen
@@ -57,14 +57,14 @@ Bilder im Rezept einfügen
 
 | Ressource | Methode | Semantik | content-type (req) | content-type (res) | Status |
 | --- | --- | --- | --- | --- | --- |
-| /Wg/{:id} | GET | gibt eine WG (id, name, strasse)zurück | application/json | application/json |1|
-| /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json |1|
-| /Wg/{:id} | DELETE | löscht eine WG | application/json | application/json |1 |
-| /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json | |
-| /Wg/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json |1|
-| /Wg/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json |1|
-| /Wg/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json |1|
-| /Wg/{:id}/Einkaufsliste/{:id} | PUT | bearbeitet eine Einkaufsliste | application/json | application/json | |
+| x | /Wg/{:id} | GET | gibt eine WG (id, name, strasse)zurück | application/json | application/json |
+| x | /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json |
+| x | /Wg/{:id} | DELETE | löscht eine WG | application/json | application/json |
+| o | /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json |
+| x | /Wg/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json |
+| x | /Wg/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json |
+| x | /Wg/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json |
+| o | /Wg/{:id}/Einkaufsliste/{:id} | PUT | bearbeitet eine Einkaufsliste | application/json | application/json |
 
 Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abendessen...
 
