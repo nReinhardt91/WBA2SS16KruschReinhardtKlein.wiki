@@ -74,14 +74,22 @@ füllt die Einkaufsliste
 löscht die Einkaufsliste
 
 2. Szenario: Ein Nutzer hat bei einer anderen WG mitgegessen. Er sucht das Rezept um es nach zu kochen und fügt die Einkaufsliste seiner WG zu, damit alle Lebensmittel dafür eingekauft werden.
-sucht Rezept
-greift auf das Rezept und Zutaten zu
-legt neue Einkaufsliste an
-trägt Lebensmittel in Einkaufsliste ein
+
+x sucht Rezept
+
+x greift auf das Rezept und Zutaten zu
+
+x legt neue Einkaufsliste an
+
+x trägt Lebensmittel in Einkaufsliste ein
 
 3. Eine WG hört von diesem Dienst und beschließt ihn auszuprobieren. Sie erstellen eine neue WG-Gruppe und suchen sich ihre ersten Gerichte aus, die sie nachkochen wollen.
 erstellen eine neue WG
-suchen Rezepte
-greifen auf ein bestimmtes Rezept zu
-legen neue Einkaufsliste an
-fügen Zutaten hinzu 
+
+x suchen Rezepte
+
+x greifen auf ein bestimmtes Rezept zu
+
+x legen neue Einkaufsliste an
+
+x fügen Zutaten hinzu 
