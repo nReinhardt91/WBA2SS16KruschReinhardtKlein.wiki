@@ -69,19 +69,19 @@ Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abende
 
 ### 3. Use Cases:
 1. Szenario: Ein Nutzer hat am nächsten Tag Geburtstag und möchte für seine Grillparty einkaufen gehen. Er geht zum nächsten Rewe und besorgt alle Lebensmittel. Nachdem Bezahlen löscht er diese Einkaufsliste.
-* legt neue Einkaufsliste an
-* füllt die Einkaufsliste
-* löscht die Einkaufsliste
+legt neue Einkaufsliste an
+füllt die Einkaufsliste
+löscht die Einkaufsliste
 
 2. Szenario: Ein Nutzer hat bei einer anderen WG mitgegessen. Er sucht das Rezept um es nach zu kochen und fügt die Einkaufsliste seiner WG zu, damit alle Lebensmittel dafür eingekauft werden.
-* sucht Rezept
-* greift auf das Rezept und Zutaten zu
-* legt neue Einkaufsliste an
-* trägt Lebensmittel in Einkaufsliste ein
+sucht Rezept
+greift auf das Rezept und Zutaten zu
+legt neue Einkaufsliste an
+trägt Lebensmittel in Einkaufsliste ein
 
 3. Eine WG hört von diesem Dienst und beschließt ihn auszuprobieren. Sie erstellen eine neue WG-Gruppe und suchen sich ihre ersten Gerichte aus, die sie nachkochen wollen.
-* erstellen eine neue WG
-* suchen Rezepte
-* greifen auf ein bestimmtes Rezept zu
-* legen neue Einkaufsliste an
-* fügen Zutaten hinzu 
+erstellen eine neue WG
+suchen Rezepte
+greifen auf ein bestimmtes Rezept zu
+legen neue Einkaufsliste an
+fügen Zutaten hinzu 
