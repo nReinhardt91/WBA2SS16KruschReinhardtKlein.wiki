@@ -61,9 +61,9 @@ Bilder im Rezept einfügen
 | /Wg/{:id} | POST | erzeugt eine WG | application/json | application/json |1|
 | /Wg/{:id} | DELETE | löscht eine WG | application/json | application/json |1 |
 | /Wg/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json | |
-| /Wg/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json | |
-| /Wg/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json | |
-| /Wg/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json | |
+| /Wg/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json |1|
+| /Wg/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json |1|
+| /Wg/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json |1|
 | /Wg/{:id}/Einkaufsliste/{:id} | PUT | bearbeitet eine Einkaufsliste | application/json | application/json | |
 
 Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abendessen...
