@@ -67,6 +67,16 @@ Bilder im Rezept einfügen
 
 Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abendessen...
 
+/* ------- */
+
+| | Ressource | Methode | Semantik | content-type (req) | content-type (res)  Status |
+| --- | --- | --- | --- | --- | --- |
+|  | /Zutat/ | GET | listet alle Zutaten auf | application/json | application/json |
+|  | /Zutat/{:id} | GET | gibt eine Zutat zurück | application/json | application/json |
+|  | /Zutat/{:id} | PUT | ändert eine Zutat | application/json | application/json |
+|  | /Zutat/{:id} | POST | fügt eine Zutat hinzu | application/json | application/json |
+|  | /Zutat/{:id} | DELETE | löscht eine Zutat | application/json | application/json |
+
 ### 3. Use Cases:
 **1.Szenario**: Ein Nutzer hat am nächsten Tag Geburtstag und möchte für seine Grillparty einkaufen gehen. Er geht zum nächsten Rewe und besorgt alle Lebensmittel. Nachdem Bezahlen löscht er diese Einkaufsliste.
 
