@@ -45,7 +45,9 @@ Anwendungslogik
 | x | /rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
 | x |  /rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
 | x |  /rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |
-| o | /rezepte/{:id}/zutaten | GET | liefert Zutaten | application/json | application/json |
+| o | /rezepte/{:id}/zutatenliste | GET | liefert Zutaten | application/json | application/json |
+| o | /rezepte/{:id}/zutatenliste | POST | liefert Zutaten | application/json | application/json |
+| o | /rezepte/{:id}/zutatenliste | DELETE| liefert Zutaten | application/json | application/json |
 | x | /rezepte | GET | listet alle Rezepte auf | application/json | application/json |
 | x | /rezepte | POST | neues Rezept anlegen | application/json | application/json |
 
