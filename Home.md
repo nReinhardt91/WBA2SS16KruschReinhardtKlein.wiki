@@ -45,9 +45,9 @@ Anwendungslogik
 | x | /rezepte/{:id} | GET | liefert das gesamte Rezept | application/json | application/json |
 | x |  /rezepte/{:id} | PUT | Rezept aktualisieren, bearbeiten | application/json | application/json |
 | x |  /rezepte/{:id} | DELETE | Rezept löschen | application/json | application/json |
-| o | /rezepte/{:id}/zutatenliste | GET | liefert Zutaten | application/json | application/json |
-| o | /rezepte/{:id}/zutatenliste | POST | liefert Zutaten | application/json | application/json |
-| o | /rezepte/{:id}/zutatenliste | DELETE| liefert Zutaten | application/json | application/json |
+| x | /rezepte/{:id}/zutatenliste | GET | liefert Zutaten | application/json | application/json |
+| x | /rezepte/{:id}/zutatenliste | POST | liefert Zutaten | application/json | application/json |
+| x | /rezepte/{:id}/zutatenliste | DELETE| liefert Zutaten | application/json | application/json |
 | x | /rezepte | GET | listet alle Rezepte auf | application/json | application/json |
 | x | /rezepte | POST | neues Rezept anlegen | application/json | application/json |
 
@@ -61,7 +61,7 @@ Bilder im Rezept einfügen
 | x | /wgs/{:id} | GET | gibt eine WG (id, name, strasse)zurück | application/json | application/json |
 | x | /wgs/{:id} | POST | erzeugt eine WG | application/json | application/json |
 | x | /wgs/{:id} | DELETE | löscht eine WG | application/json | application/json |
-| o | /wgs/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json |
+| x | /wgs/{:id}/Einkaufsliste | GET | gibt die Einkaufslisten der WG wieder | application/json | application/json |
 | x | /wgs/{:id}/Einkaufsliste/{:id} | GET | gibt eine Einkaufsliste aus | application/json | application/json |
 | x | /wgs/{:id}/Einkaufsliste/{:id} | POST| erstellt eine Einkaufsliste | application/json | application/json |
 | x | /wgs/{:id}/Einkaufsliste/{:id} | DELETE | löscht eine Einkaufsliste aus | application/json | application/json |
