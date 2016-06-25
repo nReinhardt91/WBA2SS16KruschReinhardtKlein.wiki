@@ -1,6 +1,6 @@
 ## Use Cases
 
-## #Use Case 1: Rezepte anzeigen lassen<br>
+### Use Case 1: Rezepte anzeigen lassen<br>
 Actor: Benutzer<br>
 trigger: Möchte ein Rezept angezeigt bekommen<br>
 precon: Rezepte wurden hinzugefügt<br>
