@@ -5,8 +5,8 @@ Actor: Benutzer<br>
 trigger: Möchte ein Rezept angezeigt bekommen<br>
 precon: Rezepte wurden hinzugefügt<br>
 main flow: <br>
-1. Benutzer klickt auf den Punkt "Alle Rezepte"<br>
-2. Benutzer klickt auf das gewünschte Rezept<br>
-3. Benutzer sieht sich das Rezept an<br>
+1. 1. 1. Benutzer klickt auf den Punkt "Alle Rezepte"<br>
+1. 2. 2. Benutzer klickt auf das gewünschte Rezept<br>
+1. 3. Benutzer sieht sich das Rezept an<br>
 Postcon: Rezept wurde angezeigt<br>
 End: Benutzer kehrt mir "Zurück" zur Startseite der Anwendung zurück<br>
