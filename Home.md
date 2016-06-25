@@ -79,44 +79,4 @@ Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abende
 | X | /zutaten/{:id} | POST | fügt eine Zutat hinzu | application/json | application/json |
 | X | /zutaten/{:id} | DELETE | löscht eine Zutat | application/json | application/json |
 
-### 3. Use Cases:
-**1.Szenario**: Ein Nutzer hat am nächsten Tag Geburtstag und möchte für seine Grillparty einkaufen gehen. Er geht zum nächsten Rewe und besorgt alle Lebensmittel. Nachdem Bezahlen löscht er diese Einkaufsliste.
 
-x legt neue Einkaufsliste an
-
-x füllt die Einkaufsliste
-
-x löscht die Einkaufsliste
-
-**2.Szenario**: Ein Nutzer hat bei einer anderen WG mitgegessen. Er sucht das Rezept um es nach zu kochen und fügt die Einkaufsliste seiner WG zu, damit alle Lebensmittel dafür eingekauft werden.
-
-x sucht Rezept
-
-x greift auf das Rezept und Zutaten zu
-
-x legt neue Einkaufsliste an
-
-x trägt Lebensmittel in Einkaufsliste ein
-
-**3.Szenario** Eine WG hört von diesem Dienst und beschließt ihn auszuprobieren. Sie erstellen eine neue WG-Gruppe und suchen sich ihre ersten Gerichte aus, die sie nachkochen wollen.
-
-x erstellen eine neue WG
-
-x suchen Rezepte
-
-x greifen auf ein bestimmtes Rezept zu
-
-x legen neue Einkaufsliste an
-
-x fügen Zutaten hinzu 
-
-Use Case 1: Rezept raussuchen
--Nutzer fordert alle Rezepte an.
-
--Nutzer durchsucht alle Rezepte nach etwas was er sucht.
-
--Nutzer spezifiziert welches Rezept er sich genauer angucken will.
-
--Nutzer geht einen schritt zurück, um weiter zu suchen.
-
--
