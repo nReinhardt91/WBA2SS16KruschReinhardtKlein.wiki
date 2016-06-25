@@ -112,8 +112,11 @@ x fügen Zutaten hinzu
 
 Use Case 1: Rezept raussuchen
 -Nutzer fordert alle Rezepte an.
+
 -Nutzer durchsucht alle Rezepte nach etwas was er sucht.
+
 -Nutzer spezifiziert welches Rezept er sich genauer angucken will.
+
 -Nutzer geht einen schritt zurück, um weiter zu suchen.
 
 -
