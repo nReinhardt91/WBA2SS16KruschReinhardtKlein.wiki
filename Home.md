@@ -6,7 +6,7 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 2. Spezifikation REST Webservice
 
-3. Use Cases
+[Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/UseCase)
 
 ### 1. Problemszenario:
 
