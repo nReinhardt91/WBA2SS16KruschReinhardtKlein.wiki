@@ -1,12 +1,12 @@
 ## Use Cases
 
-## #Use Case 1: Rezepte anzeigen lassen
-Actor: Benutzer
-trigger: Möchte ein Rezept angezeigt bekommen
-precon: Rezepte wurden hinzugefügt
-main flow: 
-1. Benutzer klickt auf den Punkt "Alle Rezepte"
-2. Benutzer klickt auf das gewünschte Rezept
-3. Benutzer sieht sich das Rezept an
-Postcon: Rezept wurde angezeigt
-End: Benutzer kehrt mir "Zurück" zur Startseite der Anwendung zurück
+## #Use Case 1: Rezepte anzeigen lassen<br>
+Actor: Benutzer<br>
+trigger: Möchte ein Rezept angezeigt bekommen<br>
+precon: Rezepte wurden hinzugefügt<br>
+main flow: <br>
+1. Benutzer klickt auf den Punkt "Alle Rezepte"<br>
+2. Benutzer klickt auf das gewünschte Rezept<br>
+3. Benutzer sieht sich das Rezept an<br>
+Postcon: Rezept wurde angezeigt<br>
+End: Benutzer kehrt mir "Zurück" zur Startseite der Anwendung zurück<br>
