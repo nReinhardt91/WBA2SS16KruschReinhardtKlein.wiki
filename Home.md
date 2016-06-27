@@ -80,3 +80,4 @@ Eine Einkaufsliste hat eine ID und einen Namen wie z.B. Geburtstagsliste, Abende
 | X | /zutaten/{:id} | DELETE | löscht eine Zutat | application/json | application/json |
 
 
+TODO: Anwendungslogik Dienstgeber und Dienstnutzer, Arbeitsmatrix, Fazit, Statuscodes, Aussicht und Einschaetzung, Arbeitsprozess
