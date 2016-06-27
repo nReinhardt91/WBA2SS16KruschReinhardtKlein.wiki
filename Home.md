@@ -2,22 +2,22 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 ## Gliederung:
 
-1 Projektidee und Konzeption
+* [Projektidee und Konzeption](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Projektidee und Konzeption)
 
-1 1 Spezifikation
+* [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Spezifikation)
 
-1 2 [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Use-Cases)
+* [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Use-Cases)
 
-1 3 [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Funktionen)
+* [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Funktionen)
 
-2 [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Herausforderungen)
+* [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Herausforderungen)
 
-2 1 [Aussicht](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Aussicht)
+* [Aussicht](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Aussicht)
 
-3  [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Hypermedia)
+* [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Hypermedia)
 
-4  [Statuscodes](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Statuscodes)
+* [Statuscodes](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Statuscodes)
 
-5 [Arbeitsmatrix](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Arbeitsmatrix)
+* [Arbeitsmatrix](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Arbeitsmatrix)
 
 TODO: Anwendungslogik Dienstgeber und Dienstnutzer, Arbeitsmatrix, Fazit, Statuscodes, Aussicht und Einschaetzung, Arbeitsprozess
