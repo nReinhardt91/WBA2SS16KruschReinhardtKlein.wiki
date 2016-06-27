@@ -6,7 +6,7 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 * [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Spezifikation)
 
-* [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Use-Cases)
+* [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.2-Use-Cases)
 
 * [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Funktionen)
 
