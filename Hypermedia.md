@@ -1,0 +1,2 @@
+# Hypermedia
+Dieses Prinzip bezeichnet das Verknüpfung von Knoten. Hypermedia-Prinzip wurde in diesem Projekt umgesetzt in dem beispielsweise die Liste aller Rezepte abgefragt wird und man durch klicken auf einen Eintrag, auf die entsprechende Seite des Rezepts gelangt. Jeder Eintrag ist auch mit dem jeweiligen Rezept verlinkt, dass heißt man weitergeleitet. Das gleiche ist auch bei der Auflistung aller Einkaufslisten zu finden. Mit einem Klick auf eine ausgewählte Einkaufsliste wird man auf diese weitergeleitet. 
