@@ -12,7 +12,7 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 * [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Herausforderungen)
 
-* [Aussicht](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Aussicht)
+* [Aussicht und Fazit](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Aussicht und Fazit)
 
 * [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Hypermedia)
 
