@@ -10,9 +10,9 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 * [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.3-Funktionen)
 
-* [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Herausforderungen)
+* [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/2.-Herausforderungen)
 
-* [Aussicht und Fazit](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Aussicht und Fazit)
+* [Aussicht und Fazit](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/2.1-Aussicht und Fazit)
 
 * [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Hypermedia)
 
