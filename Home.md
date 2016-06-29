@@ -2,9 +2,9 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 ## Gliederung:
 
-* [Projektidee und Konzeption](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.Projektidee und Konzeption)
+* [Projektidee und Konzeption](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.-Projektidee-und-Konzeption)
 
-* [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Spezifikation)
+* [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.1-Spezifikation)
 
 * [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.2-Use-Cases)
 
