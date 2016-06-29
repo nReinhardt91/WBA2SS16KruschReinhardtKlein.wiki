@@ -14,10 +14,10 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 * [Aussicht und Fazit](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/2.1-Aussicht und Fazit)
 
-* [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Hypermedia)
+* [Hypermedia](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/3.-Hypermedia)
 
-* [Statuscodes](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Statuscodes)
+* [Statuscodes](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/4.-Statuscodes)
 
-* [Arbeitsmatrix](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Arbeitsmatrix)
+* [Arbeitsmatrix](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/5.-Arbeitsmatrix)
 
 TODO: Anwendungslogik Dienstgeber und Dienstnutzer, Arbeitsmatrix, Fazit, Statuscodes, Aussicht und Einschaetzung, Arbeitsprozess
