@@ -4,11 +4,11 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 * [Projektidee und Konzeption](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.-Projektidee-und-Konzeption)
 
-* [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.1-Spezifikation)
+* [Spezifikation](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.1-Spezifikation-des-Dienstgebers)
 
 * [Use Cases](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.2-Use-Cases)
 
-* [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Funktionen)
+* [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/1.3-Funktionen)
 
 * [Herausforderungen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/Herausforderungen)
 
