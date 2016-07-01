@@ -16,7 +16,7 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 2. [Spezifikation des Dienstgebers](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/2.-Spezifikation-des-Dienstgebers)
 
-3. [Spezifikation des Dienstnutzer](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/3.-Spezifikation-des-Dienstnutzer)
+3. [Spezifikation des Dienstnutzer](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki//3.-Spezifikationen-des-Dienstnutzer)
 
 4. [Funktionen](https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/4.-Funktionen)
 
