@@ -26,4 +26,3 @@ Welcome to the WBA2SS16KruschReinhardtKlein wiki!
 
 7. [Hinweise zur Ausführung] (https://github.com/nReinhardt91/WBA2SS16KruschReinhardtKlein/wiki/7.-Hinweise-zur-Ausführung)
 
-TODO: Anwendungslogik Dienstgeber und Dienstnutzer, Arbeitsmatrix, Fazit, Statuscodes, Aussicht und Einschaetzung, Arbeitsprozess
